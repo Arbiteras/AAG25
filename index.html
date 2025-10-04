@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AAG25 - Anime Games Amino 2025</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Spectacular Visual Effects -->
+    <div class="cyber-particles"></div>
+    <div class="floating-elements"></div>
+    <div class="matrix-rain"></div>
+    <div class="glitch-overlay"></div>
+    <div class="neon-grid"></div>
+    
+    <!-- Gaming UI Elements -->
+    <div class="hud-overlay">
+        <div class="hud-corner top-left">
+            <div class="power-level">
+                <span class="hud-label">POWER</span>
+                <div class="power-bar">
+                    <div class="power-fill"></div>
+                </div>
+            </div>
+        </div>
+        <div class="hud-corner top-right">
+            <div class="connection-status">
+                <span class="status-dot"></span>
+                <span class="hud-label">ONLINE</span>
+            </div>
+        </div>
+        <div class="hud-corner bottom-left">
+            <div class="score-display">
+                <span class="hud-label">SCORE</span>
+                <span class="score-value" id="scoreCounter">00000</span>
+            </div>
+        </div>
+        <div class="hud-corner bottom-right">
+            <div class="fps-counter">
+                <span class="hud-label">FPS</span>
+                <span class="fps-value" id="fpsCounter">60</span>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text glitch" data-text="AAG25">AAG25</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#inicio" class="nav-link">INICIO</a>
+                <a href="#torneo" class="nav-link">TORNEO</a>
+                <a href="#cronograma" class="nav-link">CRONOGRAMA</a>
+                <a href="#registro" class="nav-link">REGISTRO</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <!-- Top Content -->
+            <div class="hero-content-top">
+                <div class="hero-title">
+                    <h1 class="glitch-text" data-text="AAG25 TOURNAMENT">AAG25 TOURNAMENT</h1>
+                    <div class="subtitle">
+                        <span class="neon-text">ANIME GAMES AMINO 2025</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Visual Center -->
+            <div class="hero-visual">
+                <div class="hologram-container">
+                    <div class="hologram-base"></div>
+                    <div class="hologram-rings">
+                        <div class="ring ring-1"></div>
+                        <div class="ring ring-2"></div>
+                        <div class="ring ring-3"></div>
+                    </div>
+                    <img src="Wiki_AAG25.jpg" alt="AAG25 Logo" class="hologram-img">
+                    <div class="scan-lines"></div>
+                    <div class="hologram-particles"></div>
+                    <div class="energy-field"></div>
+                </div>
+                <div class="floating-icons">
+                    <div class="float-icon" style="--delay: 0s;">🎮</div>
+                    <div class="float-icon" style="--delay: 0.5s;">⚡</div>
+                    <div class="float-icon" style="--delay: 1s;">🏆</div>
+                    <div class="float-icon" style="--delay: 1.5s;">🚀</div>
+                    <div class="float-icon" style="--delay: 2s;">💫</div>
+                    <div class="float-icon" style="--delay: 2.5s;">🌟</div>
+                </div>
+            </div>
+            
+            <!-- Bottom Content -->
+            <div class="hero-content-bottom">
+                <div class="hero-description">
+                    <p>El torneo gaming más épico del mundo anime</p>
+                    <p class="cyber-accent">3 - 12 OCTUBRE 2025 • GMT-3</p>
+                    <p class="event-status">🔴 EVENTO EN CURSO</p>
+                </div>
+                <div class="countdown-container">
+                    <h3>TIEMPO RESTANTE</h3>
+                    <div class="countdown" id="countdown">
+                        <div class="time-unit">
+                            <span class="time-value" id="days">00</span>
+                            <span class="time-label">DÍAS</span>
+                        </div>
+                        <div class="time-unit">
+                            <span class="time-value" id="hours">00</span>
+                            <span class="time-label">HORAS</span>
+                        </div>
+                        <div class="time-unit">
+                            <span class="time-value" id="minutes">00</span>
+                            <span class="time-label">MINUTOS</span>
+                        </div>
+                        <div class="time-unit">
+                            <span class="time-value" id="seconds">00</span>
+                            <span class="time-label">SEGUNDOS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tournament Info -->
+    <section id="torneo" class="tournament-info">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="glitch" data-text="INFORMACIÓN DEL TORNEO">INFORMACIÓN DEL TORNEO</span>
+            </h2>
+            
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="card-icon">🏆</div>
+                    <h3>TORNEOS</h3>
+                    <p class="neon-text">12 JUEGOS</p>
+                    <span class="card-detail">Clash Royale, Fortnite, Valorant y más</span>
+                </div>
+                
+                <div class="info-card">
+                    <div class="card-icon">⚡</div>
+                    <h3>LIGHTNING TOURNAMENTS</h3>
+                    <p class="neon-text">5 EVENTOS</p>
+                    <span class="card-detail">Torneos relámpago especiales</span>
+                </div>
+                
+                <div class="info-card">
+                    <div class="card-icon">📅</div>
+                    <h3>DURACIÓN</h3>
+                    <p class="neon-text">10 DÍAS</p>
+                    <span class="card-detail">3-12 Octubre 2025</span>
+                </div>
+                
+                <div class="info-card">
+                    <div class="card-icon">�</div>
+                    <h3>MODALIDAD</h3>
+                    <p class="neon-text">ONLINE</p>
+                    <span class="card-detail">Evento completamente virtual</span>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="cronograma" class="schedule">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="glitch" data-text="CRONOGRAMA DE EVENTOS">CRONOGRAMA DE EVENTOS</span>
+            </h2>
+            
+            <div class="schedule-header">
+                <p class="timezone-info">🕐 Todos los horarios en GMT-3 (Hora Argentina)</p>
+                <p class="convocatoria-info">📢 Convocatoria: 30 minutos antes de cada torneo</p>
+            </div>
+            
+            <div class="schedule-grid">
+                <!-- Week 1 -->
+                <div class="schedule-week">
+                    <h3 class="week-title">SEMANA 1 - TORNEOS PRINCIPALES</h3>
+                    
+                    <div class="schedule-day active">
+                        <div class="day-header">
+                            <h4>VIERNES 3 OCT</h4>
+                            <span class="day-status live">🔴 HOY</span>
+                        </div>
+                        <div class="events-list">
+                            <div class="event-item opening">
+                                <span class="event-time">5:00 PM</span>
+                                <span class="event-name">🎉 CEREMONIA DE APERTURA</span>
+                                <span class="event-type">Evento Especial</span>
+                            </div>
+                            <div class="event-item">
+                                <span class="event-time">6:00 PM</span>
+                                <span class="event-name">👑 CLASH ROYALE</span>
+                                <span class="event-type">Estrategia</span>
+                            </div>
+                            <div class="event-item">
+                                <span class="event-time">9:00 PM</span>
+                                <span class="event-name">🏃 FALL GUYS</span>
+                                <span class="event-type">Party Game</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="schedule-day">
+                        <div class="day-header">
+                            <h4>SÁBADO 4 OCT</h4>
+                            <span class="day-status">📅 Próximo</span>
+                        </div>
+                        <div class="events-list">
+                            <div class="event-item">
+                                <span class="event-time">4:00 PM</span>
+                                <span class="event-name">🎲 PLATO</span>
+                                <span class="event-type">Mini Juegos</span>
+                            </div>
+                            <div class="event-item">
+                                <span class="event-time">6:00 PM</span>
+                                <span class="event-name">🏗️ FORTNITE</span>
+                                <span class="event-type">Battle Royale</span>
+                            </div>
+                            <div class="event-item">
+                                <span class="event-time">8:00 PM</span>
+                                <span class="event-name">⚔️ MOBILE LEGENDS</span>
+                                <span class="event-type">MOBA</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="schedule-day">
+                        <div class="day-header">
+                            <h4>DOMINGO 5 OCT</h4>
+                            <span class="day-status">📅 Próximo</span>
+                        </div>
+                        <div class="events-list">
+                            <div class="event-item">
+                                <span class="event-time">4:00 PM</span>
+                                <span class="event-name">⛏️ MINECRAFT</span>
+                                <span class="event-type">Construcción/PvP</span>
+                            </div>
+                            <div class="event-item">
+                                <span class="event-time">6:00 PM</span>
+                                <span class="event-name">⚡ GENSHIN IMPACT</span>
+                                <span class="event-type">RPG/Gacha</span>
+                            </div>
+                            <div class="event-item">
+                                <span class="event-time">8:00 PM</span>
+                                <span class="event-name">⚔️ MOBILE LEGENDS</span>
+                                <span class="event-type">MOBA</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Week 2 - Lightning Tournaments -->
+                <div class="schedule-week">
+                    <h3 class="week-title">SEMANA 2 - LIGHTNING TOURNAMENTS ⚡</h3>
+                    
+                    <div class="schedule-day">
+                        <div class="day-header">
+                            <h4>VIERNES 10 OCT</h4>
+                            <span class="day-status lightning">⚡ Lightning</span>
+                        </div>
+                        <div class="events-list">
+                            <div class="event-item lightning-event">
+                                <span class="event-time">6:00 PM</span>
+                                <span class="event-name">🎱 POOL OCHO</span>
+                                <span class="event-type">Lightning Tournament</span>
+                            </div>
+                            <div class="event-item lightning-event">
+                                <span class="event-time">8:00 PM</span>
+                                <span class="event-name">🌟 BRAWL STARS SUPERVIVENCIA</span>
+                                <span class="event-type">Lightning Tournament</span>
+                            </div>
+                            <div class="event-item lightning-event">
+                                <span class="event-time">9:00 PM</span>
+                                <span class="event-name">⚔️ ML COLISEO 1v1</span>
+                                <span class="event-type">Lightning Tournament</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="schedule-day">
+                        <div class="day-header">
+                            <h4>SÁBADO 11 OCT</h4>
+                            <span class="day-status">📅 Próximo</span>
+                        </div>
+                        <div class="events-list">
+                            <div class="event-item">
+                                <span class="event-time">4:00 PM</span>
+                                <span class="event-name">🌟 BRAWL STARS</span>
+                                <span class="event-type">Battle Arena</span>
+                            </div>
+                            <div class="event-item lightning-event">
+                                <span class="event-time">6:00 PM</span>
+                                <span class="event-name">🎳 PLATO BOLOS-GOLF</span>
+                                <span class="event-type">Lightning Tournament</span>
+                            </div>
+                            <div class="event-item">
+                                <span class="event-time">8:00 PM</span>
+                                <span class="event-name">⚔️ MOBILE LEGENDS</span>
+                                <span class="event-type">MOBA</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="schedule-day final">
+                        <div class="day-header">
+                            <h4>DOMINGO 12 OCT</h4>
+                            <span class="day-status final">🏆 GRAN FINAL</span>
+                        </div>
+                        <div class="events-list">
+                            <div class="event-item">
+                                <span class="event-time">4:00 PM</span>
+                                <span class="event-name">🎮 ROBLOX</span>
+                                <span class="event-type">Multi-Juego</span>
+                            </div>
+                            <div class="event-item final-event">
+                                <span class="event-time">8:00 PM</span>
+                                <span class="event-name">🔫 VALORANT</span>
+                                <span class="event-type">FPS Táctico</span>
+                            </div>
+                            <div class="event-item final-event">
+                                <span class="event-time">10:00 PM</span>
+                                <span class="event-name">⚔️ MOBILE LEGENDS FINAL</span>
+                                <span class="event-type">Gran Final MOBA</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="schedule-images">
+                <h4>Cronogramas Oficiales AAG25</h4>
+                <div class="images-grid">
+                    <div class="schedule-image" onclick="openModal('1.jpg', 'Cronograma AAG25 - Día 1')">
+                        <img src="1.jpg" alt="Cronograma AAG25 - Día 1">
+                        <div class="image-overlay">
+                            <span class="image-title">DÍA 1</span>
+                            <span class="click-hint">Click para ampliar</span>
+                        </div>
+                    </div>
+                    <div class="schedule-image" onclick="openModal('2.jpg', 'Cronograma AAG25 - Día 2')">
+                        <img src="2.jpg" alt="Cronograma AAG25 - Día 2">
+                        <div class="image-overlay">
+                            <span class="image-title">DÍA 2</span>
+                            <span class="click-hint">Click para ampliar</span>
+                        </div>
+                    </div>
+                    <div class="schedule-image" onclick="openModal('3.jpg', 'Cronograma AAG25 - Día 3')">
+                        <img src="3.jpg" alt="Cronograma AAG25 - Día 3">
+                        <div class="image-overlay">
+                            <span class="image-title">DÍA 3</span>
+                            <span class="click-hint">Click para ampliar</span>
+                        </div>
+                    </div>
+                    <div class="schedule-image" onclick="openModal('4.png', 'Cronograma AAG25 - Día 4')">
+                        <img src="4.png" alt="Cronograma AAG25 - Día 4">
+                        <div class="image-overlay">
+                            <span class="image-title">DÍA 4</span>
+                            <span class="click-hint">Click para ampliar</span>
+                        </div>
+                    </div>
+                    <div class="schedule-image" onclick="openModal('5.jpg', 'Cronograma AAG25 - Día 5')">
+                        <img src="5.jpg" alt="Cronograma AAG25 - Día 5">
+                        <div class="image-overlay">
+                            <span class="image-title">DÍA 5</span>
+                            <span class="click-hint">Click para ampliar</span>
+                        </div>
+                    </div>
+                    <div class="schedule-image" onclick="openModal('6.png', 'Cronograma AAG25 - Día 6')">
+                        <img src="6.png" alt="Cronograma AAG25 - Día 6">
+                        <div class="image-overlay">
+                            <span class="image-title">DÍA 6</span>
+                            <span class="click-hint">Click para ampliar</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- Image Modal -->
+    <div id="imageModal" class="image-modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <img id="modalImage" src="" alt="">
+            <div class="modal-caption" id="modalCaption"></div>
+        </div>
+    </div>
+    
+    <!-- Achievement System -->
+    <div class="achievement-container" id="achievementContainer"></div>
+    
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <img src="Wiki_AAG25.jpg" alt="AAG25">
+            </div>
+            <div class="loading-text">
+                <h2>INICIANDO SISTEMA AAG25</h2>
+                <div class="loading-bar">
+                    <div class="loading-progress" id="loadingProgress"></div>
+                </div>
+                <p class="loading-status" id="loadingStatus">Cargando assets cyberpunk...</p>
+            </div>
+        </div>
+        <div class="loading-particles"></div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
